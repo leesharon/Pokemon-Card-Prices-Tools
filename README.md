@@ -31,6 +31,7 @@ All links were checked live as of June 2026. Contributions welcome — see [Cont
 - [Card Ladder](https://www.cardladder.com/) - Sales-history and market-index platform aggregating public card sales (eBay, Goldin, Heritage, and more) into price guides and indexes.
 - [PokeInvesting](https://pokeinvesting.com/) - Portfolio and price-tracking platform for English and Japanese cards, with daily movers, a PSA grading-ROI calculator, and inventory bookkeeping.
 - [Market Movers](https://www.marketmoversapp.com/) - Pricing and index app (sports-card-first) with a dedicated Pokémon price guide, aggregating graded and raw sales comps from eBay, Goldin, Heritage, and PSA.
+- [OmniaChart](https://omniachart.com/pokemon-card-charts/) - Price and market-cap charts of PSA-graded and raw cards built from recorded sales, comparable with Bitcoin, gold or stocks on the same chart. Nine PSA 10 cards open without an account.
 
 ## Collection & Portfolio Tracking
 
